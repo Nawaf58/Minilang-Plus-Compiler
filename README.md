@@ -20,12 +20,12 @@ The project supports:
 
 - MiniLangLexer.g4 → lexical rules
 - MiniLangParser.g4 → parser grammar
+- main.java → main run
 - valid1.txt → valid test case 1
 - valid2.txt → valid test case 2
 - invalid1.txt → invalid test case 1
 - invalid2.txt → invalid test case 2
-- parse_tree_output.txt → parse tree results
-- Report.pdf → project report
+- valid1 parse tree.png → test tree for valid1
 
 ---
 
